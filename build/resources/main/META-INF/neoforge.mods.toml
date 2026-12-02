@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "fenixauth"
+version = "1.0.2"
+displayName = "FenixAuth"
+description = "AuthMe-like authentication mod with Title prompts, 2FA, Ely.by authlib-injector handshake, permissions and full YAML config."
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.fenixauth]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.268,21.11.48],[26.2.0.95,26.3.0.118]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.fenixauth]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,)"
+ordering = "NONE"
+side = "BOTH"
