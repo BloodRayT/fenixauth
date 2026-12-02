@@ -1,9 +1,0 @@
-Manifest-Version: 1.0
-Specification-Title: FenixAuth
-Specification-Vendor: FenixCraft
-Specification-Version: 2
-Implementation-Title: FenixAuth
-Implementation-Version: 1.0.2
-Implementation-Vendor: FenixCraft
-Multi-Release: true
-
